@@ -1,7 +1,7 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 # image will be published to ghcr.io/<user>/<name>
-name: MarinaOS
+name: marinaos
 # description will be included in the image's metadata
 description: This is MarinaOS, An operating system based off the Charactor Marina Ida from Splatoon for the Steam Deck
 
